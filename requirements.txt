@@ -1,7 +1,7 @@
-fastapi==0.143.2
+fastapi==0.165.0
 uvicorn[standard]==0.54.0
-pydantic==2.14.1
-pydantic-settings==2.16.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
 # app/routers/admin.py uses pydantic's EmailStr, which pydantic has never
 # bundled validation for — it always needs email-validator installed
 # explicitly (https://docs.pydantic.dev/latest/api/networks/#pydantic.networks.EmailStr).
